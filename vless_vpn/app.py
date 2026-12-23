@@ -15,6 +15,7 @@ from gi.repository import Adw, Gdk, Gio, GLib, Gtk  # noqa: E402
 from . import APP_ID as MAIN_APP_ID  # noqa: E402
 from . import APP_NAME, ISSUES, WEBSITE, __version__, client, control, i18n, links, net, singbox  # noqa: E402
 from .i18n import _, ngettext  # noqa: E402
+from .instance import Instance  # noqa: E402
 from .store import Settings, Store  # noqa: E402
 
 # A test run under Broadway gets its own ID: the app is single-window, and an invisible test
@@ -22,8 +23,9 @@ from .store import Settings, Store  # noqa: E402
 APP_ID = os.environ.get("VLESS_VPN_APP_ID") or (
     MAIN_APP_ID + "Test" if os.environ.get("GDK_BACKEND") == "broadway" else MAIN_APP_ID
 )
-IN_SNAP = bool(os.environ.get("SNAP"))
-SNAP_NAME = os.environ.get("SNAP_INSTANCE_NAME") or "vless-vpn"
+# the name too: a terminal that is a snap itself passes its own SNAP on to us
+IN_SNAP = bool(os.environ.get("SNAP")) and os.environ.get("SNAP_NAME") == "vless-vpn"
+SNAP_NAME = (IN_SNAP and os.environ.get("SNAP_INSTANCE_NAME")) or "vless-vpn"
 DEVELOPER = "Aliona Varec"
 POLL_MS = 1500
 HELLO_EVERY = 20  # polls between checks of the service version and snap permissions
@@ -693,7 +695,9 @@ class Window(Adw.ApplicationWindow):
 
 class App(Adw.Application):
     def __init__(self, settings: Settings):
-        super().__init__(application_id=APP_ID, flags=Gio.ApplicationFlags.DEFAULT_FLAGS)
+        # the snap may not take a name on the session bus, there Instance keeps a single window
+        flags = Gio.ApplicationFlags.NON_UNIQUE if IN_SNAP else Gio.ApplicationFlags.DEFAULT_FLAGS
+        super().__init__(application_id=APP_ID, flags=flags)
         self.settings = settings
         GLib.set_application_name(APP_NAME)
 
@@ -761,7 +765,13 @@ class App(Adw.Application):
         about.present(self.get_active_window())
 
     def do_activate(self):
+        self.show_window()
+
+    def show_window(self, token: str = ""):
+        """The token of the launch lets the compositor raise a window that is already open."""
         win = self.get_active_window() or Window(self)
+        if token:
+            win.set_startup_id(token)
         win.present()
 
 
@@ -800,5 +810,17 @@ def main(argv=None) -> int:
         return 0
     if len(argv) == 3 and argv[1] == "--import":
         return import_file(argv[2])
-    return App(settings).run(argv)
+    if not IN_SNAP or len(argv) > 1:  # GApplication itself answers --help and wrong arguments
+        return App(settings).run(argv)
+    # GTK clears these variables in the process, os.environ still has them
+    token = os.environ.get("XDG_ACTIVATION_TOKEN") or os.environ.get("DESKTOP_STARTUP_ID") or ""
+    instance = Instance(APP_ID)
+    if not instance.claim(token):
+        return 0
+    app = App(settings)
+    instance.watch(app.show_window)
+    try:
+        return app.run(argv)
+    finally:
+        instance.close()
 

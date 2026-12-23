@@ -15,13 +15,6 @@ platforms:
   amd64:
   arm64:
 
-slots:
-  # GTK registers the app ID on the session bus to keep a single window
-  dbus-app:
-    interface: dbus
-    bus: session
-    name: io.github.AlionaVarec.VlessVpn
-
 apps:
   vless-vpn:
     command: usr/bin/vless-vpn
@@ -31,8 +24,6 @@ apps:
     plugs:
       - network
       - home  # for `vless-vpn --import file`; the file dialog goes through the portal anyway
-    slots:
-      - dbus-app
 
   # Runs as root and starts sing-box when the window asks for it. TUN and routes need
   # network-control, the nftables rules of sing-box need firewall-control.

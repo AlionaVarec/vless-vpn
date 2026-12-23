@@ -1,6 +1,6 @@
 [project]
 name = "vless-vpn"
-version = "1.0.0"
+version = "1.0.1"
 description = "A one-button VLESS VPN client for Linux"
 license = "GPL-3.0-or-later"
 requires-python = ">=3.10"

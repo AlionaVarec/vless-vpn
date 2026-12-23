@@ -140,7 +140,7 @@ def test_cli_version_and_import(tmp_path, monkeypatch, capsys):
 
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
     assert app.main(["vless-vpn", "--version"]) == 0
-    assert "VLESS VPN 1.0.0" in capsys.readouterr().out
+    assert "VLESS VPN 1.0.1" in capsys.readouterr().out
     links_file = tmp_path / "links.txt"
     links_file.write_text(REALITY + "\nvless://bad@x:1\n")
     assert app.main(["vless-vpn", "--import", str(links_file)]) == 0

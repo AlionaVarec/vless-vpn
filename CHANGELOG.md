@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-23)
+
+- The snap no longer asks for a name on the session bus. The app keeps a single window by itself: a second launch shows the window that is already open.
+
 ## 1.0.0 (2026-11-25)
 
 First public release.

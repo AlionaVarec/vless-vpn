@@ -3,243 +3,243 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: vless_vpn/app.py:314
+#: vless_vpn/app.py:316
 msgid "Add Config"
 msgstr ""
 
-#: vless_vpn/app.py:351 vless_vpn/app.py:85
+#: vless_vpn/app.py:353 vless_vpn/app.py:87
 msgid "Cancel"
 msgstr ""
 
-#: vless_vpn/app.py:352 vless_vpn/app.py:306
+#: vless_vpn/app.py:354 vless_vpn/app.py:308
 msgid "Delete"
 msgstr ""
 
-#: vless_vpn/app.py:602 vless_vpn/app.py:658
+#: vless_vpn/app.py:604 vless_vpn/app.py:660
 msgid "Disconnecting…"
 msgstr ""
 
-#: vless_vpn/app.py:724
+#: vless_vpn/app.py:728
 msgid "System"
 msgstr ""
 
-#: vless_vpn/app.py:728
+#: vless_vpn/app.py:732
 msgid "Language"
 msgstr ""
 
-#: vless_vpn/app.py:730
+#: vless_vpn/app.py:734
 msgid "About VLESS VPN"
 msgstr ""
 
-#: vless_vpn/app.py:760
+#: vless_vpn/app.py:764
 msgid "sing-box Core"
 msgstr ""
 
-#: vless_vpn/app.py:81
+#: vless_vpn/app.py:83
 msgid "New Config"
 msgstr ""
 
-#: vless_vpn/app.py:87
+#: vless_vpn/app.py:89
 msgid "Add"
 msgstr ""
 
-#: vless_vpn/app.py:93
+#: vless_vpn/app.py:95
 msgid "Paste a vless:// link. You can add several, one per line."
 msgstr ""
 
-#: vless_vpn/app.py:112
+#: vless_vpn/app.py:114
 msgid "Paste from Clipboard"
 msgstr ""
 
-#: vless_vpn/app.py:114
+#: vless_vpn/app.py:116
 msgid "Open File…"
 msgstr ""
 
-#: vless_vpn/app.py:161
+#: vless_vpn/app.py:163
 msgid "File with vless:// Links"
 msgstr ""
 
-#: vless_vpn/app.py:231
+#: vless_vpn/app.py:233
 msgid "Refresh Ping"
 msgstr ""
 
-#: vless_vpn/app.py:234
+#: vless_vpn/app.py:236
 msgid "Configs"
 msgstr ""
 
-#: vless_vpn/app.py:329
+#: vless_vpn/app.py:331
 #, python-brace-format
 msgid "Added {n} config"
 msgid_plural "Added {n} configs"
 msgstr[0] ""
 msgstr[1] ""
 
-#: vless_vpn/app.py:349
+#: vless_vpn/app.py:351
 msgid "You can add the link again later."
 msgstr ""
 
-#: vless_vpn/app.py:410
+#: vless_vpn/app.py:412
 msgid "n/a"
 msgstr ""
 
-#: vless_vpn/app.py:415
+#: vless_vpn/app.py:417
 msgid "no answer"
 msgstr ""
 
-#: vless_vpn/app.py:427
+#: vless_vpn/app.py:429
 msgid "Ping will appear after the VPN reconnects"
 msgstr ""
 
-#: vless_vpn/app.py:429
+#: vless_vpn/app.py:431
 msgid "TCP ping of the server"
 msgstr ""
 
-#: vless_vpn/app.py:571
+#: vless_vpn/app.py:573
 msgid "Add a config first"
 msgstr ""
 
-#: vless_vpn/app.py:599
+#: vless_vpn/app.py:601
 msgid "Switching…"
 msgstr ""
 
-#: vless_vpn/app.py:599 vless_vpn/app.py:656
+#: vless_vpn/app.py:601 vless_vpn/app.py:658
 msgid "Connecting…"
 msgstr ""
 
-#: vless_vpn/app.py:613
+#: vless_vpn/app.py:615
 msgid "Copy Command"
 msgstr ""
 
-#: vless_vpn/app.py:620
+#: vless_vpn/app.py:622
 msgid "The VPN service is not installed. Run install.sh from the project folder."
 msgstr ""
 
-#: vless_vpn/app.py:622
+#: vless_vpn/app.py:624
 msgid "The VPN service is from another version. Run install.sh again."
 msgstr ""
 
-#: vless_vpn/app.py:624 vless_vpn/daemon.py:370
+#: vless_vpn/app.py:626 vless_vpn/daemon.py:370
 msgid "Only administrators can use the VPN"
 msgstr ""
 
-#: vless_vpn/app.py:630
+#: vless_vpn/app.py:632
 msgid "Command copied"
 msgstr ""
 
-#: vless_vpn/app.py:649
+#: vless_vpn/app.py:651
 msgid "Disconnect"
 msgstr ""
 
-#: vless_vpn/app.py:649
+#: vless_vpn/app.py:651
 msgid "Connect"
 msgstr ""
 
-#: vless_vpn/app.py:654
+#: vless_vpn/app.py:656
 msgid "Connected"
 msgstr ""
 
-#: vless_vpn/app.py:673
+#: vless_vpn/app.py:675
 msgid "No configs yet. Add a vless:// link."
 msgstr ""
 
-#: vless_vpn/app.py:754
+#: vless_vpn/app.py:758
 msgid "A simple VPN client for VLESS servers. One button turns it on for the whole system."
 msgstr ""
 
-#: vless_vpn/app.py:156
+#: vless_vpn/app.py:158
 msgid "The clipboard has no text"
 msgstr ""
 
-#: vless_vpn/app.py:258
+#: vless_vpn/app.py:260
 msgid "Main Menu"
 msgstr ""
 
-#: vless_vpn/app.py:417
+#: vless_vpn/app.py:419
 #, python-brace-format
 msgid "{ms} ms"
 msgstr ""
 
-#: vless_vpn/app.py:679
+#: vless_vpn/app.py:681
 msgid "Checking internet access…"
 msgstr ""
 
-#: vless_vpn/app.py:788
+#: vless_vpn/app.py:798
 #, python-brace-format
 msgid "added: {name}"
 msgstr ""
 
-#: vless_vpn/app.py:790
+#: vless_vpn/app.py:800
 #, python-brace-format
 msgid "skipped: {error}"
 msgstr ""
 
-#: vless_vpn/app.py:331
+#: vless_vpn/app.py:333
 #, python-brace-format
 msgid "skipped: {n}"
 msgstr ""
 
-#: vless_vpn/app.py:348
+#: vless_vpn/app.py:350
 #, python-brace-format
 msgid "Delete “{name}”?"
 msgstr ""
 
-#: vless_vpn/app.py:610
+#: vless_vpn/app.py:612
 #, python-brace-format
 msgid "The VPN needs network permissions. Run in a terminal: {command}"
 msgstr ""
 
-#: vless_vpn/app.py:671
+#: vless_vpn/app.py:673
 #, python-brace-format
 msgid "{name} · ping {ping}"
 msgstr ""
 
-#: vless_vpn/app.py:681
+#: vless_vpn/app.py:683
 msgid "The VPN is on, but there is no internet through it"
 msgstr ""
 
-#: vless_vpn/app.py:784
+#: vless_vpn/app.py:794
 #, python-brace-format
 msgid "cannot read {path}: {error}"
 msgstr ""
 
-#: vless_vpn/app.py:293
+#: vless_vpn/app.py:295
 #, python-brace-format
 msgid "link error: {error}"
 msgstr ""
 
-#: vless_vpn/app.py:550
+#: vless_vpn/app.py:552
 #, python-brace-format
 msgid "Failed: {error}"
 msgstr ""
 
-#: vless_vpn/app.py:576
+#: vless_vpn/app.py:578
 #, python-brace-format
 msgid "Link error: {error}"
 msgstr ""
 
-#: vless_vpn/app.py:617
+#: vless_vpn/app.py:619
 #, python-brace-format
 msgid "The VPN service is not running. Run in a terminal: {command}"
 msgstr ""
 
-#: vless_vpn/app.py:660
+#: vless_vpn/app.py:662
 msgid "Connection Error"
 msgstr ""
 
-#: vless_vpn/app.py:589
+#: vless_vpn/app.py:591
 #, python-brace-format
 msgid "Cannot find the address of {host}"
 msgstr ""
 
-#: vless_vpn/app.py:662
+#: vless_vpn/app.py:664
 msgid "Status Unknown"
 msgstr ""
 
-#: vless_vpn/app.py:664
+#: vless_vpn/app.py:666
 msgid "Disconnected"
 msgstr ""
 
-#: vless_vpn/app.py:683
+#: vless_vpn/app.py:685
 #, python-brace-format
 msgid "Your IP: {ip} · {country}"
 msgstr ""
